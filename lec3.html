@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Video Editing - Lecture 3</title>
+<style>
+  body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #0f0f0f;
+    color: #f5f5f5;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+  }
+  .card {
+    background: #1c1c1c;
+    border-radius: 14px;
+    padding: 20px;
+    max-width: 600px;
+    width: 100%;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.6);
+    margin-bottom: 25px;
+  }
+  .heading {
+    text-align: center;
+    margin-bottom: 15px;
+  }
+  .heading h1 {
+    font-size: 1.8rem;
+    margin: 0;
+    color: #ffd700;
+  }
+  .heading h2 {
+    font-size: 1rem; 
+    margin: 5px 0 0 0;
+    color: #bbb;
+    font-weight: normal;
+  }
+  .content {
+    font-size: 0.95rem;
+    margin-bottom: 20px;
+    line-height: 1.6;
+  }
+  .content ul {
+    margin-left: 20px;
+    list-style-type: disc;
+  }
+  .video-container {
+    position: relative;
+    width: 100%;
+    padding-bottom: 56.25%;
+    border-radius: 12px;
+    overflow: hidden;
+    margin: 20px 0;
+  }
+  .video-container iframe {
+    position: absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    border: none;
+  }
+  .quiz {
+    margin-top: 15px;
+  }
+  .quiz h2 {
+    color: #ffd700;
+    margin-bottom: 12px;
+    font-size: 1.2rem;
+  }
+  .quiz p {
+    margin: 10px 0 5px;
+    font-weight: bold;
+  }
+  .quiz label {
+    display: block;
+    margin-bottom: 6px;
+    cursor: pointer;
+    font-size: 0.9rem;
+  }
+  button {
+    margin-top: 15px;
+    padding: 10px 25px;
+    border: none;
+    background: #ffd700;
+    color: #111;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+  }
+  button:hover {
+    background: #e6c200;
+    transform: scale(1.05);
+  }
+  .result {
+    margin-top: 15px;
+    font-weight: bold;
+    font-size: 1rem;
+  }
+  .task-section {
+    margin-top: 25px;
+    background: #2a2a2a;
+    padding: 15px;
+    border-radius: 12px;
+  }
+  .task-section h3 {
+    margin: 0 0 10px;
+    color: #ffd700;
+  }
+  .task-section p {
+    margin: 5px 0;
+  }
+  .task-section a {
+    color: #ffd700;
+    font-weight: bold;
+    text-decoration: none;
+  }
+  .task-section a:hover {
+    text-decoration: underline;
+  }
+</style>
+</head>
+<body>
+
+<div class="card">
+  <div class="heading">
+    <h1>Video Editing – Lecture 3</h1>
+    <h2>Mastering Text & Captions</h2>
+  </div>
+
+  <div class="content">
+    <p>
+Lecture 3 me humne text aur captions ki advanced editing seekhi. Video me text add karna sirf subtitles ke liye hi nahi balki creative aur engaging content banane ke liye bhi zaroori hota hai. Is lecture me basic text editing ke saath captioning, auto caption, glowing effects, text tracking aur premium text designs explore kiye. Saath hi, custom fonts add karna bhi seekha jisse video aur zyada professional lagta hai.
+    </p>
+    <ul>
+      <li>Text Editing – Video me likha hua text customize karna.</li>
+      <li>Captioning – Manually captions add karna for better understanding.</li>
+      <li>Auto Caption – Automatic subtitle generation feature.</li>
+      <li>Glowing Text – Creative aur attractive glowing effects apply karna.</li>
+      <li>Text Tracking – Moving objects ke saath text ko sync karna.</li>
+      <li>Premium Text Designs – Ready-made designs for professional look.</li>
+      <li>Add Fonts – Apne custom fonts ko import karke use karna.</li>
+    </ul>
+  </div>
+
+  <!-- Video Embed -->
+  <div class="video-container">
+    <iframe 
+      src="https://www.youtube.com/embed/pWUanwL-9m0?rel=0&modestbranding=1&controls=1" 
+      title="Video Editing Lecture 3" allowfullscreen></iframe>
+  </div>
+
+  <!-- Quiz Section -->
+  <div class="quiz">
+    <h2>Quick Quiz – Lecture 3</h2>
+    <form id="quizForm">
+      <p>1. Text Editing ka main purpose kya hai?</p>
+      <label><input type="radio" name="q1" value="A"> Sirf video cut karne ke liye</label>
+      <label><input type="radio" name="q1" value="B"> Video me likha hua text add aur customize karne ke liye</label>
+      <label><input type="radio" name="q1" value="C"> Background music lagane ke liye</label>
+      <label><input type="radio" name="q1" value="D"> Video ko export karne ke liye</label>
+
+      <p>2. Auto Caption ka fayda kya hai?</p>
+      <label><input type="radio" name="q2" value="A"> Captions ko automatically generate karna</label>
+      <label><input type="radio" name="q2" value="B"> Video ratio change karna</label>
+      <label><input type="radio" name="q2" value="C"> Undo/Redo karna</label>
+      <label><input type="radio" name="q2" value="D"> Video stabilize karna</label>
+
+      <p>3. Text Tracking ka use kab hota hai?</p>
+      <label><input type="radio" name="q3" value="A"> Jab text ko moving object ke saath sync karna ho</label>
+      <label><input type="radio" name="q3" value="B"> Jab video export karna ho</label>
+      <label><input type="radio" name="q3" value="C"> Jab audio trim karna ho</label>
+      <label><input type="radio" name="q3" value="D"> Jab filters lagane ho</label>
+
+      <p>4. Glowing Text effect ka main role kya hai?</p>
+      <label><input type="radio" name="q4" value="A"> Text ko zyada engaging aur attractive banana</label>
+      <label><input type="radio" name="q4" value="B"> Video ka speed badhana</label>
+      <label><input type="radio" name="q4" value="C"> Audio ko mute karna</label>
+      <label><input type="radio" name="q4" value="D"> File size kam karna</label>
+
+      <p>5. Custom Fonts add karne ka benefit kya hai?</p>
+      <label><input type="radio" name="q5" value="A"> Video ka color grading change hota hai</label>
+      <label><input type="radio" name="q5" value="B"> Video ka sound quality improve hota hai</label>
+      <label><input type="radio" name="q5" value="C"> Text design ko unique aur professional banana</label>
+      <label><input type="radio" name="q5" value="D"> Exporting faster hota hai</label>
+
+      <button type="button" onclick="checkQuiz()">Submit Quiz</button>
+    </form>
+
+    <div class="result" id="result"></div>
+  </div>
+
+  <!-- Task Section -->
+  <div class="task-section">
+    <h3>💪 Task after Lecture 3</h3>
+    <p>Create a short video (20-30 sec) using:</p>
+    <ul>
+      <li>At least 2 different text styles</li>
+      <li>1 Auto Caption or Manual Caption</li>
+      <li>1 Creative effect (Glowing Text / Text Tracking)</li>
+    </ul>
+    <p>👉 Submit your task on our <a href="http://t.me/Skill_Hive" target="_blank">Telegram Channel</a></p>
+  </div>
+</div>
+
+<script>
+const correctAnswers = {q1:"B", q2:"A", q3:"A", q4:"A", q5:"C"};
+
+function checkQuiz() {
+  let score = 0;
+  for (let i=1;i<=5;i++){
+    const qName = "q"+i;
+    const options = document.getElementsByName(qName);
+    let selected = null;
+    for (const o of options) if(o.checked){selected=o.value; break;}
+    if(!selected){
+      alert("⚠️ Please answer question "+i);
+      return;
+    }
+    if(selected===correctAnswers[qName]) score++;
+  }
+  document.getElementById("result").innerHTML = "✅ You got "+score+" out of 5 correct.";
+}
+</script>
+
+</body>
+</html>

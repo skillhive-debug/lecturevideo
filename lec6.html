@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Video Editing - Lecture 6</title>
+<style>
+  body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #0f0f0f;
+    color: #f5f5f5;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+  }
+  .card {
+    background: #1c1c1c;
+    border-radius: 14px;
+    padding: 20px;
+    max-width: 600px;
+    width: 100%;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.6);
+    margin-bottom: 25px;
+  }
+  .heading {
+    text-align: center;
+    margin-bottom: 15px;
+  }
+  .heading h1 {
+    font-size: 1.8rem;
+    margin: 0;
+    color: #ffd700;
+  }
+  .heading h2 {
+    font-size: 1rem; 
+    margin: 5px 0 0 0;
+    color: #bbb;
+    font-weight: normal;
+  }
+  .content {
+    font-size: 0.95rem;
+    margin-bottom: 20px;
+    line-height: 1.6;
+  }
+  .content ul {
+    margin-left: 20px;
+    list-style-type: disc;
+  }
+  .video-container {
+    position: relative;
+    width: 100%;
+    padding-bottom: 56.25%;
+    border-radius: 12px;
+    overflow: hidden;
+    margin: 20px 0;
+  }
+  .video-container iframe {
+    position: absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    border: none;
+  }
+  .quiz {
+    margin-top: 15px;
+  }
+  .quiz h2 {
+    color: #ffd700;
+    margin-bottom: 12px;
+    font-size: 1.2rem;
+  }
+  .quiz p {
+    margin: 10px 0 5px;
+    font-weight: bold;
+  }
+  .quiz label {
+    display: block;
+    margin-bottom: 6px;
+    cursor: pointer;
+    font-size: 0.9rem;
+  }
+  button {
+    margin-top: 15px;
+    padding: 10px 25px;
+    border: none;
+    background: #ffd700;
+    color: #111;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+  }
+  button:hover {
+    background: #e6c200;
+    transform: scale(1.05);
+  }
+  .result {
+    margin-top: 15px;
+    font-weight: bold;
+    font-size: 1rem;
+  }
+  .task-section {
+    margin-top: 25px;
+    background: #2a2a2a;
+    padding: 15px;
+    border-radius: 12px;
+  }
+  .task-section h3 {
+    margin: 0 0 10px;
+    color: #ffd700;
+  }
+  .task-section p {
+    margin: 5px 0;
+  }
+  .task-section a {
+    color: #ffd700;
+    font-weight: bold;
+    text-decoration: none;
+  }
+  .task-section a:hover {
+    text-decoration: underline;
+  }
+</style>
+</head>
+<body>
+
+<div class="card">
+  <div class="heading">
+    <h1>Video Editing – Lecture 6</h1>
+    <h2>Advanced Effects & Motion Techniques</h2>
+  </div>
+
+  <div class="content">
+    <p>
+Lecture 6 me humne advanced video editing techniques cover ki. Is lecture ka focus tha visual storytelling ko aur engaging banane par using speed ramping, colour grading, masking, cloning effects, aur text animations. Ye tools professional videos ke liye bahut important hain jisse video ki quality aur creativity dono enhance hoti hain.
+    </p>
+    <ul>
+      <li>Speed Ramping – Video ke speed ko dynamically adjust karna for cinematic effect.</li>
+      <li>Colour Grading – Footage ko aesthetically better look dena aur mood set karna.</li>
+      <li>Masking – Specific part ko highlight ya hide karna video me.</li>
+      <li>Clone Effect – Ek hi person ko multiple positions me appear karana.</li>
+      <li>Text Reveal – Walking ya moving shots me text ko dynamically reveal karna.</li>
+    </ul>
+  </div>
+
+  <!-- Video Embed -->
+  <div class="video-container">
+    <iframe 
+      src="https://www.youtube.com/embed/Vi828yRSfPg?rel=0&modestbranding=1&controls=1" 
+      title="Lecture 6 Video" 
+      allowfullscreen>
+    </iframe>
+  </div>
+
+  <!-- Quiz Section -->
+  <div class="quiz">
+    <h2>Quick Quiz – Lecture 6</h2>
+    <form id="quizForm">
+      <p>1. Speed Ramping ka main purpose kya hai?</p>
+      <label><input type="radio" name="q1" value="A"> Video ko trim karna</label>
+      <label><input type="radio" name="q1" value="B"> Video ke speed ko dynamic adjust karna</label>
+      <label><input type="radio" name="q1" value="C"> Audio ko mute karna</label>
+      <label><input type="radio" name="q1" value="D"> Colour correct karna</label>
+
+      <p>2. Colour Grading se kya achieve hota hai?</p>
+      <label><input type="radio" name="q2" value="A"> Video ke visuals ko aesthetic aur mood set karna</label>
+      <label><input type="radio" name="q2" value="B"> Video ko compress karna</label>
+      <label><input type="radio" name="q2" value="C"> Audio effect add karna</label>
+      <label><input type="radio" name="q2" value="D"> Text reveal karna</label>
+
+      <p>3. Masking ka purpose kya hai?</p>
+      <label><input type="radio" name="q3" value="A"> Specific area ko highlight ya hide karna</label>
+      <label><input type="radio" name="q3" value="B"> Text add karna</label>
+      <label><input type="radio" name="q3" value="C"> Speed adjust karna</label>
+      <label><input type="radio" name="q3" value="D"> Background music add karna</label>
+
+      <p>4. Clone effect se kya hota hai?</p>
+      <label><input type="radio" name="q4" value="A"> Ek hi person ko multiple positions me appear karna</label>
+      <label><input type="radio" name="q4" value="B"> Audio ko duplicate karna</label>
+      <label><input type="radio" name="q4" value="C"> Video trim karna</label>
+      <label><input type="radio" name="q4" value="D"> Colour correct karna</label>
+
+      <p>5. Text Reveal ka use kab hota hai?</p>
+      <label><input type="radio" name="q5" value="A"> Walking ya moving shots me text ko dynamically show karne ke liye</label>
+      <label><input type="radio" name="q5" value="B"> Audio effect ke liye</label>
+      <label><input type="radio" name="q5" value="C"> Video ko stabilize karne ke liye</label>
+      <label><input type="radio" name="q5" value="D"> Background remove karne ke liye</label>
+
+      <button type="button" onclick="checkQuiz()">Submit Quiz</button>
+    </form>
+
+    <div class="result" id="result"></div>
+  </div>
+
+  <!-- Task Section -->
+  <div class="task-section">
+    <h3>🎬 Task after Lecture 6</h3>
+    <p>Ek short video banao jisme:</p>
+    <ul>
+      <li>Speed Ramping ka use karo</li>
+      <li>Colour Grading apply karo</li>
+      <li>Masking aur Clone effect try karo</li>
+      <li>Text Reveal add karo moving subject par</li>
+    </ul>
+    <p>👉 Apna video submit karo <a href="http://t.me/Skill_Hive" target="_blank">Telegram Channel</a> par</p>
+  </div>
+</div>
+
+<script>
+const correctAnswers = {q1:"B", q2:"A", q3:"A", q4:"A", q5:"A"};
+
+function checkQuiz() {
+  let score = 0;
+  for (let i=1;i<=5;i++){
+    const qName = "q"+i;
+    const options = document.getElementsByName(qName);
+    let selected = null;
+    for (const o of options) if(o.checked){selected=o.value; break;}
+    if(!selected){
+      alert("⚠️ Please answer question "+i);
+      return;
+    }
+    if(selected===correctAnswers[qName]) score++;
+  }
+  document.getElementById("result").innerHTML = "✅ You got "+score+" out of 5 correct.";
+}
+</script>
+
+</body>
+</html>

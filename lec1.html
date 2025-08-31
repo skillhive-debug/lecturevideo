@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Video Editing - Lecture 1</title>
+<style>
+  body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #0f0f0f;
+    color: #f5f5f5;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+  }
+  .card {
+    background: #1c1c1c;
+    border-radius: 14px;
+    padding: 20px;
+    max-width: 600px;
+    width: 100%;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.6);
+    margin-bottom: 25px;
+  }
+  .heading {
+    text-align: center;
+    margin-bottom: 15px;
+  }
+  .heading h1 {
+    font-size: 1.8rem;
+    margin: 0;
+    color: #ffd700;
+  }
+  .heading h2 {
+    font-size: 1rem; 
+    margin: 5px 0 0 0;
+    color: #bbb;
+    font-weight: normal;
+  }
+  .content {
+    font-size: 0.95rem;
+    margin-bottom: 20px;
+    line-height: 1.6;
+  }
+  .content ul {
+    margin-left: 20px;
+    list-style-type: disc;
+  }
+  .video-container {
+    position: relative;
+    width: 100%;
+    padding-bottom: 56.25%;
+    border-radius: 12px;
+    overflow: hidden;
+    margin: 20px 0;
+  }
+  .video-container iframe {
+    position: absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    border: none;
+  }
+  .quiz {
+    margin-top: 15px;
+  }
+  .quiz h2 {
+    color: #ffd700;
+    margin-bottom: 12px;
+    font-size: 1.2rem;
+  }
+  .quiz p {
+    margin: 10px 0 5px;
+    font-weight: bold;
+  }
+  .quiz label {
+    display: block;
+    margin-bottom: 6px;
+    cursor: pointer;
+    font-size: 0.9rem;
+  }
+  button {
+    margin-top: 15px;
+    padding: 10px 25px;
+    border: none;
+    background: #ffd700;
+    color: #111;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+  }
+  button:hover {
+    background: #e6c200;
+    transform: scale(1.05);
+  }
+  .result {
+    margin-top: 15px;
+    font-weight: bold;
+    font-size: 1rem;
+  }
+  .task-section {
+    margin-top: 25px;
+    background: #2a2a2a;
+    padding: 15px;
+    border-radius: 12px;
+  }
+  .task-section h3 {
+    margin: 0 0 10px;
+    color: #ffd700;
+  }
+  .task-section p {
+    margin: 5px 0;
+  }
+  .task-section a {
+    color: #ffd700;
+    font-weight: bold;
+    text-decoration: none;
+  }
+  .task-section a:hover {
+    text-decoration: underline;
+  }
+</style>
+</head>
+<body>
+
+<div class="card">
+  <div class="heading">
+    <h1>Video Editing – Lecture 1</h1>
+    <h2>Basics of Editing & Sequencing</h2>
+  </div>
+
+  <div class="content">
+    <p>
+      In this first lecture of Video Editing, we will cover the fundamentals of editing such as sequencing, transitions, and audio adjustments. 
+      Good editing helps in telling a clear story, keeps the audience engaged, and enhances the overall quality of the video.
+    </p>
+    <ul>
+      <li>Introduction & Setup – Video editing basics and overview of workflow.</li>
+      <li>VPN & Importing Media – How to safely import videos and record screens.</li>
+      <li>CapCut Tools – Understanding essential tools for editing.</li>
+      <li>Cutting & Trimming – Using Split & Trim effectively for smooth edits.</li>
+      <li>Editing Functions – Undo, Redo, and maintaining correct aspect ratios.</li>
+      <li>Adding Audio – Importing and syncing background music or sound.</li>
+      <li>Rearranging Clips – Organizing video and audio on the timeline.</li>
+    </ul>
+  </div>
+
+  <!-- Video Embed -->
+  <div class="video-container">
+ <iframe 
+  src="https://www.youtube.com/embed/RbzYFdIY2y8?rel=0&modestbranding=1&controls=1" 
+  title="YouTube video player" 
+  frameborder="0" 
+  allowfullscreen>
+</iframe>
+
+" 
+      title="Video Editing Lecture 1" allowfullscreen></iframe>
+  </div>
+
+  <!-- Quiz Section -->
+  <div class="quiz">
+    <h2>Quick Quiz – Lecture 1</h2>
+    <form id="quizForm">
+      <p>1. What is the primary purpose of video editing?</p>
+      <label><input type="radio" name="q1" value="A"> To confuse the audience</label>
+      <label><input type="radio" name="q1" value="B"> To enhance storytelling</label>
+      <label><input type="radio" name="q1" value="C"> To increase file size</label>
+      <label><input type="radio" name="q1" value="D"> To make random cuts</label>
+
+      <p>2. What is a transition used for?</p>
+      <label><input type="radio" name="q2" value="A"> To switch between clips smoothly</label>
+      <label><input type="radio" name="q2" value="B"> To add noise</label>
+      <label><input type="radio" name="q2" value="C"> To change resolution</label>
+      <label><input type="radio" name="q2" value="D"> To duplicate clips</label>
+
+      <p>3. What does color correction help in?</p>
+      <label><input type="radio" name="q3" value="A"> Balancing and enhancing visuals</label>
+      <label><input type="radio" name="q3" value="B"> Making audio louder</label>
+      <label><input type="radio" name="q3" value="C"> Adding subtitles</label>
+      <label><input type="radio" name="q3" value="D"> Exporting faster</label>
+
+      <p>4. Why is audio synchronization important?</p>
+      <label><input type="radio" name="q4" value="A"> To match video with background music/dialogue</label>
+      <label><input type="radio" name="q4" value="B"> To mute the video</label>
+      <label><input type="radio" name="q4" value="C"> To delete sound</label>
+      <label><input type="radio" name="q4" value="D"> To add filters</label>
+
+      <p>5. Which format is commonly used for exporting videos for web?</p>
+      <label><input type="radio" name="q5" value="A"> .exe</label>
+      <label><input type="radio" name="q5" value="B"> .mp4</label>
+      <label><input type="radio" name="q5" value="C"> .zip</label>
+      <label><input type="radio" name="q5" value="D"> .docx</label>
+
+      <button type="button" onclick="checkQuiz()">Submit Quiz</button>
+    </form>
+
+    <div class="result" id="result"></div>
+  </div>
+
+  <!-- Task Section -->
+  <div class="task-section">
+    <h3>💪 Task after Lecture 1</h3>
+    <p>Create a short 30-second video using at least:</p>
+    <ul>
+      <li>1 transition</li>
+      <li>Basic color adjustment</li>
+      <li>Background music synced properly</li>
+    </ul>
+    <p>👉 Submit your task on our <a href="http://t.me/Skill_Hive" target="_blank">Telegram Channel</a></p>
+  </div>
+</div>
+
+<script>
+const correctAnswers = {q1:"B", q2:"A", q3:"A", q4:"A", q5:"B"};
+
+function checkQuiz() {
+  let score = 0;
+  for (let i=1;i<=5;i++){
+    const qName = "q"+i;
+    const options = document.getElementsByName(qName);
+    let selected = null;
+    for (const o of options) if(o.checked){selected=o.value; break;}
+    if(!selected){
+      alert("⚠️ Please answer question "+i);
+      return;
+    }
+    if(selected===correctAnswers[qName]) score++;
+  }
+  document.getElementById("result").innerHTML = "✅ You got "+score+" out of 5 correct.";
+}
+</script>
+
+</body>
+</html>

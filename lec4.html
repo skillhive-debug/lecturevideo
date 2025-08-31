@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Video Editing - Lecture 4</title>
+<style>
+  body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #0f0f0f;
+    color: #f5f5f5;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+  }
+  .card {
+    background: #1c1c1c;
+    border-radius: 14px;
+    padding: 20px;
+    max-width: 600px;
+    width: 100%;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.6);
+    margin-bottom: 25px;
+  }
+  .heading {
+    text-align: center;
+    margin-bottom: 15px;
+  }
+  .heading h1 {
+    font-size: 1.8rem;
+    margin: 0;
+    color: #ffd700;
+  }
+  .heading h2 {
+    font-size: 1rem; 
+    margin: 5px 0 0 0;
+    color: #bbb;
+    font-weight: normal;
+  }
+  .content {
+    font-size: 0.95rem;
+    margin-bottom: 20px;
+    line-height: 1.6;
+  }
+  .content ul {
+    margin-left: 20px;
+    list-style-type: disc;
+  }
+  .video-container {
+    position: relative;
+    width: 100%;
+    padding-bottom: 56.25%;
+    border-radius: 12px;
+    overflow: hidden;
+    margin: 20px 0;
+  }
+  .video-container iframe {
+    position: absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    border: none;
+  }
+  .quiz {
+    margin-top: 15px;
+  }
+  .quiz h2 {
+    color: #ffd700;
+    margin-bottom: 12px;
+    font-size: 1.2rem;
+  }
+  .quiz p {
+    margin: 10px 0 5px;
+    font-weight: bold;
+  }
+  .quiz label {
+    display: block;
+    margin-bottom: 6px;
+    cursor: pointer;
+    font-size: 0.9rem;
+  }
+  button {
+    margin-top: 15px;
+    padding: 10px 25px;
+    border: none;
+    background: #ffd700;
+    color: #111;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+  }
+  button:hover {
+    background: #e6c200;
+    transform: scale(1.05);
+  }
+  .result {
+    margin-top: 15px;
+    font-weight: bold;
+    font-size: 1rem;
+  }
+  .task-section {
+    margin-top: 25px;
+    background: #2a2a2a;
+    padding: 15px;
+    border-radius: 12px;
+  }
+  .task-section h3 {
+    margin: 0 0 10px;
+    color: #ffd700;
+  }
+  .task-section p {
+    margin: 5px 0;
+  }
+  .task-section a {
+    color: #ffd700;
+    font-weight: bold;
+    text-decoration: none;
+  }
+  .task-section a:hover {
+    text-decoration: underline;
+  }
+</style>
+</head>
+<body>
+
+<div class="card">
+  <div class="heading">
+    <h1>Video Editing – Lecture 4</h1>
+    <h2>Advanced Visual Effects & Background Editing</h2>
+  </div>
+
+  <div class="content">
+    <p>
+Lecture 4 me humne video editing ke aur advanced techniques seekhe. Is lecture ka main focus background removal, layering aur blending par tha. Green screen aur normal backgrounds ko efficiently remove karna, multiple layers ka use karke creative scenes banana, aur blending ke through smooth visuals create karna samjhaya gaya. Iske alawa animation & transitions, text ko video ke peeche add karna, stickers ka istemal aur B-roll shots integrate karna cover kiya gaya. Ye skills videos ko professional aur engaging banate hain.
+    </p>
+    <ul>
+      <li>Remove Green Screen – Background replace karne ke liye chroma key technique.</li>
+      <li>Remove Normal Background – Without green screen, subject isolate karna.</li>
+      <li>Layering – Multiple media elements ko ek frame me combine karna.</li>
+      <li>Blending – Clips ko creatively merge karna for smooth visuals.</li>
+      <li>Animations & Transitions – Dynamic aur engaging video movement ke liye.</li>
+      <li>Text Behind Video – Foreground aur background ka creative text effect.</li>
+      <li>Stickers – Fun aur creative overlay elements add karna.</li>
+      <li>B-roll – Extra footage add karke storytelling enhance karna.</li>
+    </ul>
+  </div>
+
+  <!-- Video Embed -->
+  <div class="video-container">
+    <iframe 
+      src="https://www.youtube.com/embed/M-Z9lav9Ohs?rel=0&modestbranding=1&controls=1" 
+      title="Lecture 4 Video" 
+      allowfullscreen>
+    </iframe>
+  </div>
+
+  <!-- Quiz Section -->
+  <div class="quiz">
+    <h2>Quick Quiz – Lecture 4</h2>
+    <form id="quizForm">
+      <p>1. Green Screen removal ko kya kehte hain?</p>
+      <label><input type="radio" name="q1" value="A"> Auto Caption</label>
+      <label><input type="radio" name="q1" value="B"> Chroma Key</label>
+      <label><input type="radio" name="q1" value="C"> Blending</label>
+      <label><input type="radio" name="q1" value="D"> Layering</label>
+
+      <p>2. Layering ka main use kya hai?</p>
+      <label><input type="radio" name="q2" value="A"> Multiple clips ko ek frame me combine karna</label>
+      <label><input type="radio" name="q2" value="B"> Audio mix karna</label>
+      <label><input type="radio" name="q2" value="C"> Undo/Redo karna</label>
+      <label><input type="radio" name="q2" value="D"> Export settings</label>
+
+      <p>3. Blending effect se kya hota hai?</p>
+      <label><input type="radio" name="q3" value="A"> Clips ko creatively merge karke smooth visuals bante hain</label>
+      <label><input type="radio" name="q3" value="B"> Captions auto generate hote hain</label>
+      <label><input type="radio" name="q3" value="C"> Stickers auto lag jaate hain</label>
+      <label><input type="radio" name="q3" value="D"> Export fast hota hai</label>
+
+      <p>4. Text behind video effect ka matlab kya hai?</p>
+      <label><input type="radio" name="q4" value="A"> Text ko completely hide karna</label>
+      <label><input type="radio" name="q4" value="B"> Text ko background ke peeche creatively place karna</label>
+      <label><input type="radio" name="q4" value="C"> Text ko caption me convert karna</label>
+      <label><input type="radio" name="q4" value="D"> Stickers ke sath text mix karna</label>
+
+      <p>5. B-roll shots ka main fayda kya hai?</p>
+      <label><input type="radio" name="q5" value="A"> Storytelling ko enhance karna</label>
+      <label><input type="radio" name="q5" value="B"> Audio ko trim karna</label>
+      <label><input type="radio" name="q5" value="C"> Transitions delete karna</label>
+      <label><input type="radio" name="q5" value="D"> Video ko crop karna</label>
+
+      <button type="button" onclick="checkQuiz()">Submit Quiz</button>
+    </form>
+
+    <div class="result" id="result"></div>
+  </div>
+
+  <!-- Task Section -->
+  <div class="task-section">
+    <h3>💪 Task after Lecture 4</h3>
+    <p>Create a 45-second video using at least:</p>
+    <ul>
+      <li>Green screen ya normal background remove karke ek creative scene banao</li>
+      <li>Ek blending effect apply karo</li>
+      <li>Text ko creatively background ke peeche rakho</li>
+      <li>Ek chhota B-roll sequence add karo</li>
+    </ul>
+    <p>👉 Submit your task on our <a href="http://t.me/Skill_Hive" target="_blank">Telegram Channel</a></p>
+  </div>
+</div>
+
+<script>
+const correctAnswers = {q1:"B", q2:"A", q3:"A", q4:"B", q5:"A"};
+
+function checkQuiz() {
+  let score = 0;
+  for (let i=1;i<=5;i++){
+    const qName = "q"+i;
+    const options = document.getElementsByName(qName);
+    let selected = null;
+    for (const o of options) if(o.checked){selected=o.value; break;}
+    if(!selected){
+      alert("⚠️ Please answer question "+i);
+      return;
+    }
+    if(selected===correctAnswers[qName]) score++;
+  }
+  document.getElementById("result").innerHTML = "✅ You got "+score+" out of 5 correct.";
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Video Editing - Lecture 7</title>
+<style>
+  body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #0f0f0f;
+    color: #f5f5f5;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+  }
+  .card {
+    background: #1c1c1c;
+    border-radius: 14px;
+    padding: 20px;
+    max-width: 600px;
+    width: 100%;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.6);
+    margin-bottom: 25px;
+  }
+  .heading {
+    text-align: center;
+    margin-bottom: 15px;
+  }
+  .heading h1 {
+    font-size: 1.8rem;
+    margin: 0;
+    color: #ffd700;
+  }
+  .heading h2 {
+    font-size: 1rem; 
+    margin: 5px 0 0 0;
+    color: #bbb;
+    font-weight: normal;
+  }
+  .content {
+    font-size: 0.95rem;
+    margin-bottom: 20px;
+    line-height: 1.6;
+  }
+  .content ul {
+    margin-left: 20px;
+    list-style-type: disc;
+  }
+  .video-container {
+    position: relative;
+    width: 100%;
+    padding-bottom: 56.25%;
+    border-radius: 12px;
+    overflow: hidden;
+    margin: 20px 0;
+  }
+  .video-container iframe {
+    position: absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    border: none;
+  }
+  .quiz {
+    margin-top: 15px;
+  }
+  .quiz h2 {
+    color: #ffd700;
+    margin-bottom: 12px;
+    font-size: 1.2rem;
+  }
+  .quiz p {
+    margin: 10px 0 5px;
+    font-weight: bold;
+  }
+  .quiz label {
+    display: block;
+    margin-bottom: 6px;
+    cursor: pointer;
+    font-size: 0.9rem;
+  }
+  button {
+    margin-top: 15px;
+    padding: 10px 25px;
+    border: none;
+    background: #ffd700;
+    color: #111;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+  }
+  button:hover {
+    background: #e6c200;
+    transform: scale(1.05);
+  }
+  .result {
+    margin-top: 15px;
+    font-weight: bold;
+    font-size: 1rem;
+  }
+  .task-section {
+    margin-top: 25px;
+    background: #2a2a2a;
+    padding: 15px;
+    border-radius: 12px;
+  }
+  .task-section h3 {
+    margin: 0 0 10px;
+    color: #ffd700;
+  }
+  .task-section p {
+    margin: 5px 0;
+  }
+  .task-section a {
+    color: #ffd700;
+    font-weight: bold;
+    text-decoration: none;
+  }
+  .task-section a:hover {
+    text-decoration: underline;
+  }
+</style>
+</head>
+<body>
+
+<div class="card">
+  <div class="heading">
+    <h1>Video Editing – Lecture 7</h1>
+    <h2>Advanced Backgrounds & Effects</h2>
+  </div>
+
+  <div class="content">
+    <p>
+Lecture 7 me humne video ke background aur visual effects pe focus kiya. Is lecture me green screen removal, shadow creation, background effects aur text adding, article highlighting, country highlighting aur map animation sikhaya gaya. Saath hi, sound effects add karna bhi cover hua taaki final video engaging aur professional lage.
+    </p>
+    <ul>
+      <li>Remove Green Screen – Background ko replace ya remove karna seamlessly.</li>
+      <li>Create Shadow – Video elements me depth aur realism add karna.</li>
+      <li>Background Effects – Visuals ko aur attractive aur dynamic banana.</li>
+      <li>Background Text & Article Highlighting – Important information highlight karna.</li>
+      <li>Adding Sound Effects – Video ko engaging aur interactive banane ke liye.</li>
+      <li>Country Highlighting & Map Animation – Informative visuals ke liye geographic representation.</li>
+    </ul>
+  </div>
+
+  <!-- Video Embed -->
+  <div class="video-container">
+    <iframe 
+      src="https://www.youtube.com/embed/LHRqolP72CY?rel=0&modestbranding=1&controls=1" 
+      title="Lecture 7 Video" 
+      allowfullscreen>
+    </iframe>
+  </div>
+
+  <!-- Quiz Section -->
+  <div class="quiz">
+    <h2>Quick Quiz – Lecture 7</h2>
+    <form id="quizForm">
+      <p>1. Green Screen remove ka main purpose kya hai?</p>
+      <label><input type="radio" name="q1" value="A"> Background replace karna ya remove karna</label>
+      <label><input type="radio" name="q1" value="B"> Audio edit karna</label>
+      <label><input type="radio" name="q1" value="C"> Text add karna</label>
+      <label><input type="radio" name="q1" value="D"> Clip trim karna</label>
+
+      <p>2. Shadow create karne se video me kya improve hota hai?</p>
+      <label><input type="radio" name="q2" value="A"> Depth aur realism</label>
+      <label><input type="radio" name="q2" value="B"> Audio quality</label>
+      <label><input type="radio" name="q2" value="C"> Text formatting</label>
+      <label><input type="radio" name="q2" value="D"> Video speed</label>
+
+      <p>3. Background text aur article highlighting ka use kya hai?</p>
+      <label><input type="radio" name="q3" value="A"> Important information highlight karne ke liye</label>
+      <label><input type="radio" name="q3" value="B"> Video ko compress karne ke liye</label>
+      <label><input type="radio" name="q3" value="C"> Audio adjust karne ke liye</label>
+      <label><input type="radio" name="q3" value="D"> Masking ke liye</label>
+
+      <p>4. Sound effects add karne ka purpose kya hai?</p>
+      <label><input type="radio" name="q4" value="A"> Video ko engaging aur interactive banane ke liye</label>
+      <label><input type="radio" name="q4" value="B"> Video compress karne ke liye</label>
+      <label><input type="radio" name="q4" value="C"> Text reveal ke liye</label>
+      <label><input type="radio" name="q4" value="D"> Video trimming ke liye</label>
+
+      <p>5. Map animation aur country highlighting ka main benefit kya hai?</p>
+      <label><input type="radio" name="q5" value="A"> Geographic information ko visual aur attractive banane ke liye</label>
+      <label><input type="radio" name="q5" value="B"> Audio edit karne ke liye</label>
+      <label><input type="radio" name="q5" value="C"> Video ko slow motion karne ke liye</label>
+      <label><input type="radio" name="q5" value="D"> Text formatting ke liye</label>
+
+      <button type="button" onclick="checkQuiz()">Submit Quiz</button>
+    </form>
+
+    <div class="result" id="result"></div>
+  </div>
+
+  <!-- Task Section -->
+  <div class="task-section">
+    <h3>🎬 Task after Lecture 7</h3>
+    <p>Ek short video banao jisme:</p>
+    <ul>
+      <li>Green screen remove karke naya background add karo</li>
+      <li>Shadow create karo aur background effects use karo</li>
+      <li>Article highlighting aur background text add karo</li>
+      <li>Sound effects aur map animation include karo</li>
+    </ul>
+    <p>👉 Apna video submit karo <a href="http://t.me/Skill_Hive" target="_blank">Telegram Channel</a> par</p>
+  </div>
+</div>
+
+<script>
+const correctAnswers = {q1:"A", q2:"A", q3:"A", q4:"A", q5:"A"};
+
+function checkQuiz() {
+  let score = 0;
+  for (let i=1;i<=5;i++){
+    const qName = "q"+i;
+    const options = document.getElementsByName(qName);
+    let selected = null;
+    for (const o of options) if(o.checked){selected=o.value; break;}
+    if(!selected){
+      alert("⚠️ Please answer question "+i);
+      return;
+    }
+    if(selected===correctAnswers[qName]) score++;
+  }
+  document.getElementById("result").innerHTML = "✅ You got "+score+" out of 5 correct.";
+}
+</script>
+
+</body>
+</html>

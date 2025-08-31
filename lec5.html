@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Video Editing - Lecture 5</title>
+<style>
+  body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #0f0f0f;
+    color: #f5f5f5;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+  }
+  .card {
+    background: #1c1c1c;
+    border-radius: 14px;
+    padding: 20px;
+    max-width: 600px;
+    width: 100%;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.6);
+    margin-bottom: 25px;
+  }
+  .heading {
+    text-align: center;
+    margin-bottom: 15px;
+  }
+  .heading h1 {
+    font-size: 1.8rem;
+    margin: 0;
+    color: #ffd700;
+  }
+  .heading h2 {
+    font-size: 1rem; 
+    margin: 5px 0 0 0;
+    color: #bbb;
+    font-weight: normal;
+  }
+  .content {
+    font-size: 0.95rem;
+    margin-bottom: 20px;
+    line-height: 1.6;
+  }
+  .content ul {
+    margin-left: 20px;
+    list-style-type: disc;
+  }
+  .video-container {
+    position: relative;
+    width: 100%;
+    padding-bottom: 56.25%;
+    border-radius: 12px;
+    overflow: hidden;
+    margin: 20px 0;
+  }
+  .video-container iframe {
+    position: absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    border: none;
+  }
+  .quiz {
+    margin-top: 15px;
+  }
+  .quiz h2 {
+    color: #ffd700;
+    margin-bottom: 12px;
+    font-size: 1.2rem;
+  }
+  .quiz p {
+    margin: 10px 0 5px;
+    font-weight: bold;
+  }
+  .quiz label {
+    display: block;
+    margin-bottom: 6px;
+    cursor: pointer;
+    font-size: 0.9rem;
+  }
+  button {
+    margin-top: 15px;
+    padding: 10px 25px;
+    border: none;
+    background: #ffd700;
+    color: #111;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+  }
+  button:hover {
+    background: #e6c200;
+    transform: scale(1.05);
+  }
+  .result {
+    margin-top: 15px;
+    font-weight: bold;
+    font-size: 1rem;
+  }
+  .task-section {
+    margin-top: 25px;
+    background: #2a2a2a;
+    padding: 15px;
+    border-radius: 12px;
+  }
+  .task-section h3 {
+    margin: 0 0 10px;
+    color: #ffd700;
+  }
+  .task-section p {
+    margin: 5px 0;
+  }
+  .task-section a {
+    color: #ffd700;
+    font-weight: bold;
+    text-decoration: none;
+  }
+  .task-section a:hover {
+    text-decoration: underline;
+  }
+</style>
+</head>
+<body>
+
+<div class="card">
+  <div class="heading">
+    <h1>Video Editing – Lecture 5</h1>
+    <h2>Audio Editing & Enhancements</h2>
+  </div>
+
+  <div class="content">
+    <p>
+Lecture 5 me humne video editing ke audio-related features ko deeply explore kiya. Is lecture ka focus tha audio ko import, extract aur enhance karna. Humne seekha ki kaise background music ya sound effects add kiye jaate hain, apna voiceover record kiya jaa sakta hai, aur different voice effects apply kiye jaa sakte hain. Vocal isolation aur noise removal techniques ne audio ko professional banaya. Speed control aur sound balance ke through ek engaging aur high-quality video banane ki practice ki gayi.
+    </p>
+    <ul>
+      <li>Import Audio – External audio files ko project me laana.</li>
+      <li>Extract Audio – Video me se audio track alag karna.</li>
+      <li>Add Sound Effects – Creative effects add karke video ko enhance karna.</li>
+      <li>Voiceover – Apni recording directly video par lagana.</li>
+      <li>Voice Effects – Pitch, echo ya robotic effects lagana.</li>
+      <li>Vocal Isolation – Music se vocals alag karna ya background remove karna.</li>
+      <li>Speed Control – Audio ko fast/slow karna for creativity.</li>
+      <li>Noise Removal – Background disturbances clean karna.</li>
+    </ul>
+  </div>
+
+  <!-- Video Embed -->
+  <div class="video-container">
+    <iframe 
+      src="https://www.youtube.com/embed/-atvh5StCZA?rel=0&modestbranding=1&controls=1" 
+      title="Lecture 5 Video" 
+      allowfullscreen>
+    </iframe>
+  </div>
+
+  <!-- Quiz Section -->
+  <div class="quiz">
+    <h2>Quick Quiz – Lecture 5</h2>
+    <form id="quizForm">
+      <p>1. Extract Audio ka matlab kya hai?</p>
+      <label><input type="radio" name="q1" value="A"> Video se audio ko alag karna</label>
+      <label><input type="radio" name="q1" value="B"> Video me effects lagana</label>
+      <label><input type="radio" name="q1" value="C"> Voiceover add karna</label>
+      <label><input type="radio" name="q1" value="D"> Video speed badhana</label>
+
+      <p>2. Voiceover ka main purpose kya hai?</p>
+      <label><input type="radio" name="q2" value="A"> Background noise remove karna</label>
+      <label><input type="radio" name="q2" value="B"> Apni recording directly video me dalna</label>
+      <label><input type="radio" name="q2" value="C"> Music ka pitch badalna</label>
+      <label><input type="radio" name="q2" value="D"> Stickers add karna</label>
+
+      <p>3. Vocal Isolation se kya hota hai?</p>
+      <label><input type="radio" name="q3" value="A"> Vocals ko music se alag kiya jaa sakta hai</label>
+      <label><input type="radio" name="q3" value="B"> Stickers add hote hain</label>
+      <label><input type="radio" name="q3" value="C"> Video ka background hat jata hai</label>
+      <label><input type="radio" name="q3" value="D"> Audio speed reset ho jata hai</label>
+
+      <p>4. Noise Removal ka fayda kya hai?</p>
+      <label><input type="radio" name="q4" value="A"> Video ko blur karna</label>
+      <label><input type="radio" name="q4" value="B"> Background disturbances clean karna</label>
+      <label><input type="radio" name="q4" value="C"> Stickers lagana</label>
+      <label><input type="radio" name="q4" value="D"> Zoom effect add karna</label>
+
+      <p>5. Speed control se kya kiya jaa sakta hai?</p>
+      <label><input type="radio" name="q5" value="A"> Audio ko fast ya slow play karna</label>
+      <label><input type="radio" name="q5" value="B"> Text ko blur karna</label>
+      <label><input type="radio" name="q5" value="C"> Captions add karna</label>
+      <label><input type="radio" name="q5" value="D"> Stickers lagana</label>
+
+      <button type="button" onclick="checkQuiz()">Submit Quiz</button>
+    </form>
+
+    <div class="result" id="result"></div>
+  </div>
+
+  <!-- Task Section -->
+  <div class="task-section">
+    <h3>🎧 Task after Lecture 5</h3>
+    <p>Ek 30–45 second ka video banao jisme:</p>
+    <ul>
+      <li>Ek external audio import karke use karo</li>
+      <li>Voiceover record karo</li>
+      <li>Ek sound effect lagao</li>
+      <li>Noise removal apply karo</li>
+    </ul>
+    <p>👉 Apna video submit karo <a href="http://t.me/Skill_Hive" target="_blank">Telegram Channel</a> par</p>
+  </div>
+</div>
+
+<script>
+const correctAnswers = {q1:"A", q2:"B", q3:"A", q4:"B", q5:"A"};
+
+function checkQuiz() {
+  let score = 0;
+  for (let i=1;i<=5;i++){
+    const qName = "q"+i;
+    const options = document.getElementsByName(qName);
+    let selected = null;
+    for (const o of options) if(o.checked){selected=o.value; break;}
+    if(!selected){
+      alert("⚠️ Please answer question "+i);
+      return;
+    }
+    if(selected===correctAnswers[qName]) score++;
+  }
+  document.getElementById("result").innerHTML = "✅ You got "+score+" out of 5 correct.";
+}
+</script>
+
+</body>
+</html>
